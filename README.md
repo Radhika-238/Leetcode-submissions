@@ -117,8 +117,13 @@ This repository documents my ongoing SQL learning and technical interview prepar
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->

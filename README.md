@@ -110,3 +110,15 @@ B.Tech — Computer Science and Engineering
 ---
 
 This repository documents my ongoing SQL learning and technical interview preparation through practical database problems.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
+<!---LeetCode Topics End-->

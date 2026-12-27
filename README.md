@@ -126,6 +126,7 @@ This repository documents my ongoing SQL learning and technical interview prepar
 ## Two Pointers
 |  |
 | ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0141-linked-list-cycle](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
@@ -136,4 +137,8 @@ This repository documents my ongoing SQL learning and technical interview prepar
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
+## Array
+|  |
+| ------- |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 <!---LeetCode Topics End-->

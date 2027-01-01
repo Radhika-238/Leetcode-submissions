@@ -116,12 +116,14 @@ This repository documents my ongoing SQL learning and technical interview prepar
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0141-linked-list-cycle](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0206-reverse-linked-list) |
 ## Two Pointers
 |  |
@@ -141,4 +143,8 @@ This repository documents my ongoing SQL learning and technical interview prepar
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->

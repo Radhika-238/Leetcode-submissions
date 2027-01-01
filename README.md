@@ -147,4 +147,20 @@ This repository documents my ongoing SQL learning and technical interview prepar
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0002-add-two-numbers) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/Radhika-238/Leetcode-submissions/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
